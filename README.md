@@ -31,11 +31,10 @@ The Brie Carre, Mediterranean and Spinach Supreme pizzas appear in the bottom 5 
 
 ## Dashboard Screenshot
 ![Dashboard](https://github.com/mayankchandel1106/Pizza_Sales_Report_Dashboard/blob/main/Pizza_Sales_Dashboard_Screenshot.png)
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Pizza_Sales_Report_Dashboard/blob/main/Pizza_Sales_Dashboard_Screenshot_1.png)
 
 ## About Me
 **Mayank Singh Chandel**: Data Analyst | MIS Analyst, Delhi, India
 B.E. Mechanical Engineering · CloudyML Data Analytics Certified · 3+ years in MIS operations and solar design
 **Skills:** SQL · Python · R · Excel · Power BI · Tableau
-
 📫 [LinkedIn](https://www.linkedin.com/in/1mayanksinghchandel1) · [Email](Mayankchandel1106@.com)
