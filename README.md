@@ -30,7 +30,7 @@ Large pizzas account for **45.9% of sales**, nearly half of all revenue.
 The Brie Carre, Mediterranean and Spinach Supreme pizzas appear in the bottom 5 for revenue, pizzas sold *and* orders. Brie Carre is the weakest by far: **$11.6K revenue, 490 pizzas, 480 orders**, roughly **a fifth of the volume** of the best seller (Classic Deluxe, 2.45K pizzas). The bottom 5 by revenue together bring in just **8.8%** of the total.
 
 ## Dashboard Screenshot
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Pizza_Sales_Report_Dashboard/blob/main/Pizza_Sales_Dashboard_Screenshot.png)
 ![Dashboard]()
 
 ## About Me
